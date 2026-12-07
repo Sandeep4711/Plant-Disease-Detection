@@ -1,4 +1,5 @@
-# 🌱 Plant Disease Detection System (AgriShield AI)
+# Plant-Disease-Detection
+## 🌱 Plant Disease Detection System (AgriShield AI)
 
 An automated, **100% offline-capable** agricultural web application and machine learning system built to detect diseases from plant leaf images across **38 crop & disease classes**, evaluate pathogen severity, speak diagnoses aloud in **4 languages**, and provide actionable organic and chemical treatment recommendations to farmers without requiring an internet connection.
 
