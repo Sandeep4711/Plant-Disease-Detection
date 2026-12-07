@@ -1,0 +1,55 @@
+================================================================================
+    PLANT LEAFS DATASET (38 CLASSES) - MODEL EVALUATION REPORT
+================================================================================
+
+Total Validation Samples Evaluated: 1900
+Number of Disease & Healthy Classes: 38
+Overall Validation Accuracy: 91.47%
+Training Accuracy: 100.00%
+
+                                                    precision    recall  f1-score   support
+
+                                Apple - Apple scab     0.9200    0.9200    0.9200        50
+                                 Apple - Black rot     0.8621    1.0000    0.9259        50
+                          Apple - Cedar apple rust     0.8846    0.9200    0.9020        50
+                                   Apple - healthy     0.9500    0.7600    0.8444        50
+                               Blueberry - healthy     0.8846    0.9200    0.9020        50
+          Cherry (including sour) - Powdery mildew     0.9615    1.0000    0.9804        50
+                 Cherry (including sour) - healthy     0.9231    0.9600    0.9412        50
+Corn (maize) - Cercospora leaf spot Gray leaf spot     0.9565    0.8800    0.9167        50
+                       Corn (maize) - Common rust      1.0000    1.0000    1.0000        50
+               Corn (maize) - Northern Leaf Blight     0.8846    0.9200    0.9020        50
+                            Corn (maize) - healthy     1.0000    0.9200    0.9583        50
+                                 Grape - Black rot     0.9231    0.9600    0.9412        50
+                      Grape - Esca (Black Measles)     0.9600    0.9600    0.9600        50
+        Grape - Leaf blight (Isariopsis Leaf Spot)     0.8929    1.0000    0.9434        50
+                                   Grape - healthy     1.0000    1.0000    1.0000        50
+          Orange - Haunglongbing (Citrus greening)     0.9231    0.9600    0.9412        50
+                            Peach - Bacterial spot     0.7778    0.8400    0.8077        50
+                                   Peach - healthy     1.0000    1.0000    1.0000        50
+                     Pepper, bell - Bacterial spot     0.8696    0.8000    0.8333        50
+                            Pepper, bell - healthy     0.8800    0.8800    0.8800        50
+                             Potato - Early blight     0.9231    0.9600    0.9412        50
+                              Potato - Late blight     1.0000    0.7600    0.8636        50
+                                  Potato - healthy     0.9600    0.9600    0.9600        50
+                               Raspberry - healthy     0.9600    0.9600    0.9600        50
+                                 Soybean - healthy     0.8214    0.9200    0.8679        50
+                           Squash - Powdery mildew     0.9200    0.9200    0.9200        50
+                          Strawberry - Leaf scorch     0.8889    0.9600    0.9231        50
+                              Strawberry - healthy     1.0000    1.0000    1.0000        50
+                           Tomato - Bacterial spot     0.9200    0.9200    0.9200        50
+                             Tomato - Early blight     0.7500    0.8400    0.7925        50
+                              Tomato - Late blight     0.9444    0.6800    0.7907        50
+                                Tomato - Leaf Mold     0.8462    0.8800    0.8627        50
+                       Tomato - Septoria leaf spot     0.8696    0.8000    0.8333        50
+     Tomato - Spider mites Two-spotted spider mite     0.9200    0.9200    0.9200        50
+                              Tomato - Target Spot     0.8800    0.8800    0.8800        50
+            Tomato - Tomato Yellow Leaf Curl Virus     0.8800    0.8800    0.8800        50
+                      Tomato - Tomato mosaic virus     0.9231    0.9600    0.9412        50
+                                  Tomato - healthy     1.0000    0.9600    0.9796        50
+
+                                          accuracy                         0.9147      1900
+                                         macro avg     0.9174    0.9147    0.9141      1900
+                                      weighted avg     0.9174    0.9147    0.9141      1900
+
+================================================================================
